@@ -7,15 +7,27 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/CUR-Estimator/CUR-Estimator-Missing-Data-Imputation-Wu-2025.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/CUR-Estimator/)
 [![Journal](https://img.shields.io/badge/Neurocomputing_(Elsevier)-2025-orange)](https://doi.org/10.1016/j.neucom.2025.130876)
+[![GitHub Code](https://img.shields.io/badge/GitHub-Source_Code-blue?logo=github)](https://github.com/haozewu/cur-estimator)
+[![Companion Website](https://img.shields.io/badge/Website-Project_Demo-success)](https://wuhz.net/pub/cure)
 
 ---
 
 ### 📄 Free Full-Text Access (Open-Access Accepted Manuscript)
 
 * **Download Free PDF:** **[CUR-Estimator-Missing-Data-Imputation-Wu-2025.pdf](https://zhao62.github.io/CUR-Estimator/CUR-Estimator-Missing-Data-Imputation-Wu-2025.pdf)**
+* **Official Code Repository:** **[https://github.com/haozewu/cur-estimator](https://github.com/haozewu/cur-estimator)** *(Complete PyTorch implementation, installation & quick start)*
+* **Companion Project Website:** **[https://wuhz.net/pub/cure](https://wuhz.net/pub/cure)** *(Interactive web demo & multi-language support)*
 * **Publisher Version (Version of Record):** [ScienceDirect (Elsevier)](https://doi.org/10.1016/j.neucom.2025.130876)
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Neurocomputing, Vol. 651, 130876 (2025), available online at https://doi.org/10.1016/j.neucom.2025.130876. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
+
+---
+
+## 💻 Open-Source Code & Companion Website
+
+The first author has established an official code repository and an interactive project website for this work:
+* 🛠️ **GitHub Code Repository:** [https://github.com/haozewu/cur-estimator](https://github.com/haozewu/cur-estimator)
+* 🌐 **Companion Project Website:** [https://wuhz.net/pub/cure](https://wuhz.net/pub/cure)
 
 ---
 
