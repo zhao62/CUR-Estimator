@@ -34,7 +34,7 @@ In **Prognostics and Health Management (PHM)** of aero-engines, life-cycle degra
 
 ---
 
-## 🧠 Methodology Overview (CUR-Estimator)
+## ⚙️ Methodology Overview (CUR-Estimator)
 
 To overcome these issues, we propose the **Constrained Unseen Recovery Estimator (CUR-Estimator)**:
 
