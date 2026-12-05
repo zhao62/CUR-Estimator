@@ -16,7 +16,7 @@
 
 * **Download Free PDF:** **[CUR-Estimator-Missing-Data-Imputation-Wu-2025.pdf](https://zhao62.github.io/CUR-Estimator/CUR-Estimator-Missing-Data-Imputation-Wu-2025.pdf)**
 * **Official Code Repository:** **[https://github.com/haozewu/cur-estimator](https://github.com/haozewu/cur-estimator)** *(Complete PyTorch implementation, installation & quick start)*
-* **Companion Project Website:** **[https://wuhz.net/pub/cure](https://wuhz.net/pub/cure)** *(Interactive web demo & multi-language support)*
+* **Companion Project Website:** **[https://wuhz.net/pub/cure](https://wuhz.net/pub/cure)** *(multi-language support)*
 * **Publisher Version (Version of Record):** [ScienceDirect (Elsevier)](https://doi.org/10.1016/j.neucom.2025.130876)
 
 > *Copyright & License Notice: This is the author's accepted manuscript of an article published in Neurocomputing, Vol. 651, 130876 (2025), available online at https://doi.org/10.1016/j.neucom.2025.130876. Shared for non-commercial personal academic access under a [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/) license.*
