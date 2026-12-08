@@ -9,7 +9,7 @@
 [![Journal](https://img.shields.io/badge/Neurocomputing_(Elsevier)-2025-orange)](https://doi.org/10.1016/j.neucom.2025.130876)
 [![GitHub Code](https://img.shields.io/badge/GitHub-Source_Code-blue?logo=github)](https://github.com/haozewu/cur-estimator)
 [![Companion Website](https://img.shields.io/badge/Website-Project_Demo-success)](https://wuhz.net/pub/cure)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
